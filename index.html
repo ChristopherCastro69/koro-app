@@ -2,14 +2,14 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Koro: privacy and deleting your account</title>
+<title>Koro: privacy</title>
 <style>
 body{font:17px/1.6 system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:2rem 1.25rem 4rem;color:#1c1c1e;background:#fff}
 h1,h2{line-height:1.25;color:#7a1e2c}h2{margin-top:2.2rem}a{color:#7a1e2c}li{margin:.4rem 0}
 @media(prefers-color-scheme:dark){body{background:#1b1716;color:#f0ebe6}h1,h2,a{color:#e8a33a}}
 </style>
-<h1>Koro: privacy and deleting your account</h1>
-<p>Koro is a free app for church choirs. It has no ads and no tracking. You can use nearly all of it without an account. Last updated 27 December 2026.</p>
+<h1>Koro: privacy</h1>
+<p>Koro is a free app for church choirs. It has no ads, no tracking and no accounts. Last updated 27 December 2026.</p>
 
 <h2>What stays on your phone</h2>
 <ul>
@@ -18,29 +18,17 @@ h1,h2{line-height:1.25;color:#7a1e2c}h2{margin-top:2.2rem}a{color:#7a1e2c}li{mar
 </ul>
 <p>If your phone's own backup is on, Android or iOS may include Koro's songs and settings in it. On Android, photos of song sheets are left out of cloud backups.</p>
 
-<h2>What Koro sends without an account</h2>
+<h2>What Koro asks for online</h2>
 <ul>
-<li>When it opens with internet, Koro downloads its list of approved song folders from Google Drive, and asks our server whether any community song on your phone has been taken down. That request holds the songs' ids and nothing about you.</li>
-<li>Searching the community library sends the words you search for. Downloading a shared folder asks Google Drive for it.</li>
-<li>Looking up chords on the web opens other websites inside Koro. Those sites follow their own privacy policies.</li>
+<li>When it opens with internet, Koro downloads a list from Google Drive that says which shared folders their owners asked us to take down.</li>
+<li>If you add a shared Google Drive folder, Koro asks Google Drive for the songs in it.</li>
+<li>Looking up chords opens your phone's own browser with a DuckDuckGo search. Koro does not read the pages you visit. Those sites follow their own privacy policies.</li>
 </ul>
 <p>As with any internet use, those services can see your phone's internet address.</p>
 
-<h2>What Koro keeps if you sign in</h2>
-<p>Signing in with Google is optional. You need it only to suggest, rate or report a community song. We then keep:</p>
-<ul>
-<li>your Google name and email</li>
-<li>the songs you suggest, with your answers about who owns them and any note you add</li>
-<li>your ratings and reports</li>
-</ul>
-<p>This is stored with Supabase, our database provider, in Singapore, and is sent over an encrypted connection. We do not sell it or use it for advertising. Suggested songs are read by a reviewer, and approved ones can be seen by everyone who uses Koro.</p>
-
-<h2 id="delete">Delete your account</h2>
-<p><strong>In Koro:</strong> open the menu, tap <strong>You</strong>, then <strong>Delete my account</strong>.</p>
-<p><strong>Without the app:</strong> email <a href="mailto:topitops123@gmail.com?subject=Koro%3A%20delete%20my%20account">topitops123@gmail.com</a> from the address you signed in with, with the subject "Koro: delete my account". We will delete it within 30 days.</p>
-<p><strong>Deleted:</strong> your name, email, sign-in, ratings, private notes, and suggestions that were not published.</p>
-<p><strong>Kept, without your name:</strong> songs already published or taken down, their copyright permission records, and reports. We keep these so that we can show who allowed a song to be shared and answer copyright claims.</p>
-<p>Songs on your own phone are not touched. To remove them, delete them in Koro or uninstall it.</p>
+<h2 id="delete">Accounts from test versions</h2>
+<p>This version has no accounts. A few people signed in to a test version with Google. If you are one of them, you can still tap <strong>You</strong>, then <strong>Delete my account</strong>, or email <a href="mailto:topitops123@gmail.com?subject=Koro%3A%20delete%20my%20account">topitops123@gmail.com</a> from the address you signed in with. We will delete your name, email and ratings within 30 days. Until then they are kept with Supabase, our database provider, in Singapore. If you kept a community song from a test version, Koro also asks that server whether the song has been taken down.</p>
+<p>To remove your songs from your phone, delete them in Koro or uninstall it.</p>
 
 <h2>Children</h2>
 <p>Koro is not directed at children under 13.</p>
