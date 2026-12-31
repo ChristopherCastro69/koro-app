@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Join in Koro</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;max-width:30rem;margin:0 auto;padding:2.5rem 1.25rem 4rem;color:#1c1c1e;background:#fff}
+h1{line-height:1.25;color:#7a1e2c;font-size:1.6rem;margin:0 0 .4rem}a{color:#7a1e2c}
+.code{font:600 2rem/1.2 ui-monospace,Menlo,monospace;letter-spacing:.12em;margin:1.4rem 0 .2rem}
+.open{display:block;margin:1.4rem 0;padding:.9rem 1rem;border-radius:14px;background:#7a1e2c;color:#fff;text-align:center;text-decoration:none;font-weight:600}
+ol{padding-left:1.2rem}li{margin:.35rem 0}.quiet{color:#6b6b70;font-size:.95rem}
+@media(prefers-color-scheme:dark){body{background:#1b1716;color:#f0ebe6}h1,a{color:#e8a33a}.open{background:#e8a33a;color:#1b1716}.quiet{color:#a9a29b}}
+</style>
+<h1>Join in Koro</h1>
+<div id="found" hidden>
+<p>Your choir leader shared a list with you. It follows theirs by itself.</p>
+<p class="code" id="code"></p>
+<a class="open" id="open" href="#">Open in Koro</a>
+<p>If the button does nothing:</p>
+<ol>
+<li>Open Koro.</li>
+<li>Go to <strong>Line-ups</strong> and tap <strong>Join with a code</strong>.</li>
+<li>Type the code above.</li>
+</ol>
+<p class="quiet">Koro needs to be on this phone first. Ask your choir leader for it.</p>
+</div>
+<div id="none" hidden>
+<p>This link has no invite code in it. Ask your choir leader to send it again, or type the code they gave you in Koro: <strong>Line-ups</strong>, then <strong>Join with a code</strong>.</p>
+</div>
+<p class="quiet"><a href="../">About Koro and privacy</a></p>
+<script>
+(function () {
+  // The code sits after the # so it is never sent to this site. Nothing here is stored or sent anywhere.
+  var typed = decodeURIComponent(location.hash.slice(1)).replace(/[^A-Za-z0-9]/g, '').toUpperCase();
+  if (typed.length !== 8) { document.getElementById('none').hidden = false; return; }
+  var shown = typed.slice(0, 4) + '-' + typed.slice(4);
+  var android = /Android/i.test(navigator.userAgent);
+  var link = android ? 'intent://join/' + shown + '#Intent;scheme=ph.koro.app;package=ph.koro.app;end' : 'ph.koro.app://join/' + shown;
+  document.getElementById('code').textContent = shown;
+  document.getElementById('open').href = link;
+  document.getElementById('found').hidden = false;
+  // Try to open Koro straight away; the button is there for phones that want a tap first.
+  setTimeout(function () { location.href = link; }, 400);
+})();
+</script>
+</html>
