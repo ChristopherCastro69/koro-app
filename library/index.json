@@ -15,6 +15,7 @@
      "credit": {
       "music": "Msgr. Rudy Villanueva"
      },
+     "version": 3,
      "key": "D"
     },
     {
@@ -24,6 +25,7 @@
      "credit": {
       "music": "Msgr. Rudy Villanueva"
      },
+     "version": 3,
      "key": "E"
     },
     {
@@ -33,6 +35,7 @@
      "credit": {
       "music": "Msgr. Rudy Villanueva"
      },
+     "version": 4,
      "key": "D"
     },
     {
@@ -42,6 +45,7 @@
      "credit": {
       "music": "Msgr. Rudy Villanueva"
      },
+     "version": 3,
      "key": "C"
     },
     {
@@ -51,6 +55,7 @@
      "credit": {
       "music": "Msgr. Rudy Villanueva"
      },
+     "version": 4,
      "key": "F"
     },
     {
@@ -60,6 +65,7 @@
      "credit": {
       "music": "Richard Proulx"
      },
+     "version": 4,
      "key": "G"
     },
     {
@@ -69,6 +75,7 @@
      "credit": {
       "music": "Msgr. Rudy Villanueva"
      },
+     "version": 3,
      "key": "E"
     },
     {
@@ -78,6 +85,7 @@
      "credit": {
       "music": "Ferdz M. Bautista"
      },
+     "version": 1,
      "key": "Bb"
     },
     {
@@ -87,6 +95,7 @@
      "credit": {
       "music": "Msgr. Rudy Villanueva"
      },
+     "version": 3,
      "key": "D"
     },
     {
@@ -96,6 +105,7 @@
      "credit": {
       "music": "Fr. Manoling Francisco"
      },
+     "version": 4,
      "key": "G"
     },
     {
@@ -105,6 +115,7 @@
      "credit": {
       "music": "Rev. Fr. Randy A. Figuracion, SDB"
      },
+     "version": 1,
      "key": "D"
     },
     {
@@ -115,6 +126,7 @@
       "music": "Isaac Watts",
       "arrangement": "L. Monterde"
      },
+     "version": 3,
      "key": "D"
     },
     {
@@ -124,6 +136,7 @@
      "credit": {
       "music": "Rev. Fr. Randy A. Figuracion, SDB"
      },
+     "version": 3,
      "key": "G"
     },
     {
@@ -133,6 +146,7 @@
      "credit": {
       "music": "Msgr. Rudy Villanueva"
      },
+     "version": 3,
      "key": "D"
     },
     {
@@ -143,6 +157,7 @@
       "music": "Msgr. Rudy Villanueva",
       "arrangement": "L. Monterde"
      },
+     "version": 4,
      "key": "F"
     },
     {
@@ -152,6 +167,7 @@
      "credit": {
       "music": "Russel Mathew Estano"
      },
+     "version": 1,
      "key": "C"
     },
     {
@@ -162,6 +178,7 @@
       "music": "John Francis Wade",
       "arrangement": "L. Monterde"
      },
+     "version": 4,
      "key": "G"
     },
     {
@@ -171,6 +188,7 @@
      "credit": {
       "music": "Rev. Fr. Randy A. Figuracion, SDB"
      },
+     "version": 1,
      "key": "D"
     },
     {
@@ -180,6 +198,7 @@
      "credit": {
       "music": "Msgr. Rudy Villanueva"
      },
+     "version": 3,
      "key": "D"
     }
    ]
