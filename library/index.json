@@ -3,6 +3,56 @@
  "updated": "2027-01-01",
  "sets": [
   {
+   "id": "choir-songs",
+   "name": "Choir songs",
+   "about": "Mass songs and hymns sent in by choir members, with a part for each voice.",
+   "file": "choir-songs.koro",
+   "songs": [
+    {
+     "id": "choir-alleluia-mass-of-st-therese",
+     "title": "Alleluia (The Mass of St. Therese)",
+     "voices": "SATB",
+     "credit": {
+      "music": "Ronaldo Raz"
+     },
+     "version": 1,
+     "key": "G"
+    },
+    {
+     "id": "choir-gloria-3rd-mass",
+     "title": "Gloria (3rd Mass)",
+     "voices": "SATB",
+     "credit": {
+      "music": "Msgr. Rudy Villanueva",
+      "arrangement": "Joshua A. Montayre"
+     },
+     "version": 1,
+     "key": "E"
+    },
+    {
+     "id": "choir-glory-to-god-mass-of-christ-the-savior",
+     "title": "Glory to God (Mass of Christ the Savior)",
+     "voices": "SATB",
+     "credit": {
+      "music": "Dan Schutte"
+     },
+     "version": 1,
+     "key": "D"
+    },
+    {
+     "id": "choir-of-the-fathers-love-begotten",
+     "title": "Of The Father's Love Begotten",
+     "voices": "SATB",
+     "credit": {
+      "words": "Aurelius Prudentius",
+      "music": "Divinum Mysterium, plainsong"
+     },
+     "version": 1,
+     "key": "D"
+    }
+   ]
+  },
+  {
    "id": "misa-de-gallo",
    "name": "Misa de Gallo",
    "about": "Songs for the dawn Masses before Christmas, with a part for each voice.",
