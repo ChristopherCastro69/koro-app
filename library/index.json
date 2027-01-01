@@ -1,0 +1,188 @@
+{
+ "koro": 1,
+ "updated": "2027-01-01",
+ "sets": [
+  {
+   "id": "misa-de-gallo",
+   "name": "Misa de Gallo",
+   "about": "Songs for the dawn Masses before Christmas, with a part for each voice.",
+   "file": "misa-de-gallo.koro",
+   "songs": [
+    {
+     "id": "misa-agnus-dei-11th-mass-satb",
+     "title": "Agnus Dei",
+     "voices": "SATB",
+     "credit": {
+      "music": "Msgr. Rudy Villanueva"
+     },
+     "key": "D"
+    },
+    {
+     "id": "misa-akong-gasa-satb",
+     "title": "Akong Gasa",
+     "voices": "SATB",
+     "credit": {
+      "music": "Msgr. Rudy Villanueva"
+     },
+     "key": "E"
+    },
+    {
+     "id": "misa-allelluia-pastorela-satb",
+     "title": "Allelluia",
+     "voices": "SATB",
+     "credit": {
+      "music": "Msgr. Rudy Villanueva"
+     },
+     "key": "D"
+    },
+    {
+     "id": "misa-amahan-namo-1-satb",
+     "title": "Amahan namo 1",
+     "voices": "SATB",
+     "credit": {
+      "music": "Msgr. Rudy Villanueva"
+     },
+     "key": "C"
+    },
+    {
+     "id": "misa-ang-bitoon-sa-lngit-satb",
+     "title": "Ang Bitoon sa Lngit",
+     "voices": "SATB",
+     "credit": {
+      "music": "Msgr. Rudy Villanueva"
+     },
+     "key": "F"
+    },
+    {
+     "id": "misa-angels-we-have-heared-on-high",
+     "title": "Angels We Have Heard On High",
+     "voices": "S",
+     "credit": {
+      "music": "Richard Proulx"
+     },
+     "key": "G"
+    },
+    {
+     "id": "misa-dumuol-ka-kyrie-11th-mass-satb",
+     "title": "Dumuol Ka (Kyrie)",
+     "voices": "SATB",
+     "credit": {
+      "music": "Msgr. Rudy Villanueva"
+     },
+     "key": "E"
+    },
+    {
+     "id": "misa-handog-namin-sa-iyo-ama",
+     "title": "Handog Namin sa Iyo Ama",
+     "voices": "SATB",
+     "credit": {
+      "music": "Ferdz M. Bautista"
+     },
+     "key": "Bb"
+    },
+    {
+     "id": "misa-himaya-sa-dios-11th-mass-satb",
+     "title": "Himaya Sa Dios",
+     "voices": "SATB",
+     "credit": {
+      "music": "Msgr. Rudy Villanueva"
+     },
+     "key": "D"
+    },
+    {
+     "id": "misa-in-him",
+     "title": "In Him",
+     "voices": "S",
+     "credit": {
+      "music": "Fr. Manoling Francisco"
+     },
+     "key": "G"
+    },
+    {
+     "id": "misa-isangyaw-ta",
+     "title": "Isangyaw Ta",
+     "voices": "SATB",
+     "credit": {
+      "music": "Rev. Fr. Randy A. Figuracion, SDB"
+     },
+     "key": "D"
+    },
+    {
+     "id": "misa-joy-to-the-world",
+     "title": "Joy to the World!",
+     "voices": "ST",
+     "credit": {
+      "music": "Isaac Watts",
+      "arrangement": "L. Monterde"
+     },
+     "key": "D"
+    },
+    {
+     "id": "misa-magkahiusa-satb",
+     "title": "Magkahiusa",
+     "voices": "SATB",
+     "credit": {
+      "music": "Rev. Fr. Randy A. Figuracion, SDB"
+     },
+     "key": "G"
+    },
+    {
+     "id": "misa-magnificat-2",
+     "title": "Magnificat II",
+     "voices": "SATB",
+     "credit": {
+      "music": "Msgr. Rudy Villanueva"
+     },
+     "key": "D"
+    },
+    {
+     "id": "misa-mamalik-ta",
+     "title": "Mamalik Ta",
+     "voices": "S",
+     "credit": {
+      "music": "Msgr. Rudy Villanueva",
+      "arrangement": "L. Monterde"
+     },
+     "key": "F"
+    },
+    {
+     "id": "misa-matag-kaon",
+     "title": "Matag Kaon Namo Niining Pan",
+     "voices": "SATB",
+     "credit": {
+      "music": "Russel Mathew Estano"
+     },
+     "key": "C"
+    },
+    {
+     "id": "misa-o-come-all-ye-faithfull",
+     "title": "O Come All Ye Faithful",
+     "voices": "S",
+     "credit": {
+      "music": "John Francis Wade",
+      "arrangement": "L. Monterde"
+     },
+     "key": "G"
+    },
+    {
+     "id": "misa-santos-figuracion",
+     "title": "Santos (Figuracion)",
+     "voices": "SATB",
+     "credit": {
+      "music": "Rev. Fr. Randy A. Figuracion, SDB"
+     },
+     "key": "D"
+    },
+    {
+     "id": "misa-santos-11th-mass-satb",
+     "title": "Santos 11th Mass",
+     "voices": "SATB",
+     "credit": {
+      "music": "Msgr. Rudy Villanueva"
+     },
+     "key": "D"
+    }
+   ]
+  }
+ ]
+}
