@@ -9,6 +9,26 @@
    "file": "choir-songs.koro",
    "songs": [
     {
+     "id": "choir-agnus-dei-3rd-mass",
+     "title": "Agnus Dei (3rd Mass)",
+     "voices": "SATB",
+     "credit": {
+      "music": "Msgr. Rudy V. Villanueva"
+     },
+     "version": 1,
+     "key": "G"
+    },
+    {
+     "id": "choir-ako-ang-pan-sa-kinabuhi",
+     "title": "Ako ang Pan sa Kinabuhi",
+     "voices": "SATB",
+     "credit": {
+      "music": "Bryan Angelo T. Bisin"
+     },
+     "version": 1,
+     "key": "Ab"
+    },
+    {
      "id": "choir-alleluia-mass-of-st-therese",
      "title": "Alleluia (The Mass of St. Therese)",
      "voices": "SATB",
@@ -17,6 +37,16 @@
      },
      "version": 1,
      "key": "G"
+    },
+    {
+     "id": "choir-batobalani-sa-gugma",
+     "title": "Batobalani sa Gugma",
+     "voices": "SATB",
+     "credit": {
+      "music": "Traditional"
+     },
+     "version": 1,
+     "key": "C"
     },
     {
      "id": "choir-gloria-3rd-mass",
@@ -40,6 +70,38 @@
      "key": "D"
     },
     {
+     "id": "choir-great-amen-ramos",
+     "title": "Great Amen",
+     "voices": "SATB",
+     "credit": {
+      "music": "Mervic A. Ramos"
+     },
+     "version": 1,
+     "key": "D"
+    },
+    {
+     "id": "choir-kyrie-3rd-mass",
+     "title": "Kyrie (3rd Mass)",
+     "voices": "SATB",
+     "credit": {
+      "music": "Msgr. Rudy Villanueva",
+      "arrangement": "Joshua Montayre"
+     },
+     "version": 1,
+     "key": "D"
+    },
+    {
+     "id": "choir-o-senyor-santo-nino",
+     "title": "O Senyor Sto. Niño",
+     "voices": "SATB",
+     "credit": {
+      "music": "Renato C. Sagayno",
+      "arrangement": "Joshua Montayre"
+     },
+     "version": 1,
+     "key": "C"
+    },
+    {
      "id": "choir-of-the-fathers-love-begotten",
      "title": "Of The Father's Love Begotten",
      "voices": "SATB",
@@ -49,6 +111,48 @@
      },
      "version": 1,
      "key": "D"
+    },
+    {
+     "id": "choir-sanctus-3rd-mass",
+     "title": "Sanctus (3rd Mass)",
+     "voices": "SATB",
+     "credit": {
+      "music": "Msgr. Rudy Villanueva",
+      "arrangement": "Joshua A. Montayre"
+     },
+     "version": 1,
+     "key": "D"
+    },
+    {
+     "id": "choir-santo-nino-gugma-ko",
+     "title": "Santo Niño, Gugma Ko",
+     "voices": "SATB",
+     "credit": {
+      "music": "Manny Lapingcao",
+      "arrangement": "Niño Bañares"
+     },
+     "version": 1,
+     "key": "C"
+    },
+    {
+     "id": "choir-viva-pit-senyor",
+     "title": "Viva, Pit Senyor!",
+     "voices": "SATB",
+     "credit": {
+      "music": "Emmanuel Abellana"
+     },
+     "version": 1,
+     "key": "E"
+    },
+    {
+     "id": "choir-viva-santo-nino",
+     "title": "Viva, Santo Niño!",
+     "voices": "SATB",
+     "credit": {
+      "arrangement": "Joshua Montayre"
+     },
+     "version": 1,
+     "key": "G"
     }
    ]
   },
